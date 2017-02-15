@@ -5,9 +5,9 @@
 #Components of Web Services
 
 ####The basic web services platform is XML + HTTP. All the standard web services work using the following components
-    ####SOAP (Simple Object Access Protocol)
-    ####UDDI (Universal Description, Discovery and Integration)
-    ####WSDL (Web Services Description Language)
+####SOAP (Simple Object Access Protocol)
+####UDDI (Universal Description, Discovery and Integration)
+####WSDL (Web Services Description Language)
 
 #What is REST?
 
@@ -19,8 +19,8 @@
 
 ###The following HTTP methods are most commonly used in a REST based architecture.
 
-    ####GET − Provides a read only access to a resource.
-    ####PUT − Used to create a new resource.
-    ####DELETE − Used to remove a resource.
-    ####POST − Used to update an existing resource or create a new resource.
-    ####OPTIONS − Used to get the supported operations on a resource.
+####GET − Provides a read only access to a resource.
+####PUT − Used to create a new resource.
+####DELETE − Used to remove a resource.
+####POST − Used to update an existing resource or create a new resource.
+####OPTIONS − Used to get the supported operations on a resource.
