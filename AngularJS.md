@@ -13,3 +13,12 @@
 ####4._Services _ − AngularJS come with several built-in services for example $https: to make a XMLHttpRequests. These are singleton objects which are instantiated only once in app.
 ####5._Filters _ − These select a subset of items from an array and returns a new array.
 ####6._Directives _ − Directives are markers on DOM elements (such as elements, attributes, css, and more). These can be used to create custom HTML tags that serve as new, custom widgets. AngularJS has built-in directives (ngBind, ngModel...)
+
+#Advantages of AngularJS
+
+    ####a. AngularJS provides capability to create Single Page Application in a very clean and maintainable way.
+    ####b. AngularJS provides data binding capability to HTML thus giving user a rich and responsive experience
+    ####c. AngularJS code is unit testable.
+    ####d. AngularJS uses dependency injection and make use of separation of concerns.
+    ####e. AngularJS provides reusable components.
+
